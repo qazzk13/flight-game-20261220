@@ -1,8 +1,8 @@
 # Paper Plane Post
 
-[![make.fun](https://img.shields.io/badge/make.fun-best--flight--game-blue)](https://make.fun/c/best-flight-game-20261220-1200)
-[![live](https://img.shields.io/badge/play-live-green)](https://qazzk13.github.io/flight-game-20261220/game/)
-[![license](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
+![make.fun](https://make.fun/badge/best-flight-game-20261220-1200.svg)
+![rank](https://make.fun/badge/best-flight-game-20261220-1200/qazzk13/flight-game-20261220/rank.svg)
+![reward](https://make.fun/badge/best-flight-game-20261220-1200/qazzk13/flight-game-20261220/reward.svg)
 
 A little flight game about the morning post route. You are a paper plane
 crossing rooftops and hills: thread the golden rings, pick up the letters
